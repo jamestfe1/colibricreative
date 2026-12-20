@@ -431,6 +431,7 @@ dialog .button { width: 100%; }
 @media (max-width: 380px) {
   header { gap: 10px; }
   .logo { font-size: 19px; }
+  .call { padding-inline: 10px; }
   .call .icon { display: none; }
   .filters button { font-size: .8rem; padding-inline: 12px; }
   .intro .actions { font-size: .85rem; gap: 14px; }
