@@ -194,3 +194,39 @@ function addServices(category, offerings) {
 addServices("projects", projects);
 addServices("ongoing", ongoing);
 followCategory();
+
+const sessions = {
+  consultation: [
+    [30, 45, "Get focused advice on one question or decision."],
+    [60, 85, "Explore a challenge in depth and map out your next steps."],
+  ],
+  working: [
+    [90, 125, "Work through a specific challenge together and put a plan into action."],
+  ],
+};
+
+document.querySelectorAll("[data-session]").forEach((button) => {
+  const key = button.dataset.session;
+  const name = button.closest("article").querySelector("h3").textContent;
+  const choices = sessions[key].map(([minutes, amount, description]) => [
+    `${minutes} minutes`, `${price(amount)} USD`, description,
+  ]);
+  button.addEventListener("click", () => {
+    showOptions("1:1 session", name, choices, (index) => {
+      const [minutes] = sessions[key][index];
+      const [duration, cost] = choices[index];
+      const link = window.stripeLinks?.[`${key}${minutes}`];
+      if (/^https:\/\/buy\.stripe\.com\/[a-zA-Z0-9_-]+$/.test(link)) {
+        action.href = link;
+        action.textContent = `Pay ${cost} with Stripe ↗`;
+        nextStep.textContent = "Pay securely on Stripe. I’ll follow up by email to schedule your session.";
+      } else {
+        const subject = `${name} · ${duration} · ${cost}`;
+        const body = `Hi Marina, please send me a Stripe payment link and available times for the ${minutes}-minute ${name.toLowerCase()} (${cost}).`;
+        action.href = `${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        action.textContent = "Request Stripe link by email ↗";
+        nextStep.textContent = `Request the ${minutes}-minute session by email. I’ll send a secure Stripe link for ${cost} and available times.`;
+      }
+    });
+  });
+});

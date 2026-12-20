@@ -13,6 +13,7 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-latin-standard-normal.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-latin-standard-italic.woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/stripe-links.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body id="top">
@@ -115,13 +116,13 @@
         <img src="assets/flower.svg" width="86" height="86" alt="">
         <h3>Consultation</h3>
         <p>Bring a brand, website, or marketing question. Leave with clear next steps.</p>
-        <button class="card-action" data-session="consultation">$45 / $85 <span>30 or 60 min <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span></button>
+        <button class="card-action" data-session="consultation" aria-label="Choose a consultation: 30 minutes for $45 or 60 minutes for $85">From $45 <span>30 or 60 min <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span></button>
       </article>
       <article class="card">
         <img src="assets/flowers.svg" width="86" height="86" alt="">
         <h3>Working session</h3>
         <p>Work side by side on a content plan, customer journey, or workflow you can put to use.</p>
-        <button class="card-action" data-session="working">$125 · 90 min <span>Get started <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span></button>
+        <button class="card-action" data-session="working" aria-label="Book a 90-minute working session for $125">$125 · 90 min <span>Get started <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span></button>
       </article>
     </div>
     <div id="projects" class="grid" hidden></div>
@@ -187,7 +188,7 @@
     <div class="label" id="dialog-type"></div>
     <h2 id="dialog-title"></h2>
     <div id="options"></div>
-    <p id="next-step"></p>
+    <p id="next-step" aria-live="polite"></p>
     <a class="button" id="continue"></a>
   </dialog>
 </body>
