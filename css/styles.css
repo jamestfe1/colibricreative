@@ -20,9 +20,9 @@
 
 :root {
   --paper: #fffdf7;
-  --ink: #3e2756;
-  --blue: #204cc8;
-  --line: #3e275638;
+  --ink: #101f3c;
+  --blue: #6d3bb0;
+  --line: #15294c38;
   --display: Newsreader, Georgia, serif;
   --header: clamp(88px, 7.2vw, 116px);
   --height: clamp(690px, 55vw, 910px);
@@ -90,8 +90,8 @@ em { color: var(--blue); font-weight: 420; }
   transition: transform .25s, background .25s, box-shadow .25s;
 }
 .button:hover {
-  background: #1239a4;
-  box-shadow: 0 6px 16px #16368126;
+  background: #54288a;
+  box-shadow: 0 6px 16px #54288a26;
   transform: translateY(-3px);
 }
 .icon { width: 21px; height: 21px; flex: none; transition: translate .25s; }
@@ -134,7 +134,7 @@ nav { gap: clamp(22px, 3.15vw, 64px); font-weight: 580; }
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 16px;
-  box-shadow: 0 12px 28px #3e275615;
+  box-shadow: 0 12px 28px #101f3c15;
 }
 .menu a { display: block; padding: 10px 0; }
 .call { padding: 12px 22px; background: var(--ink); gap: 15px; }
@@ -283,7 +283,7 @@ h1 em svg {
   flex-wrap: wrap;
 }
 .card-action::after { position: absolute; inset: 0; content: ""; border-radius: 24px; }
-.card-action span { color: #143fba; font-size: .92rem; gap: 5px; }
+.card-action span { color: var(--blue); font-size: .92rem; gap: 5px; }
 .card:hover { transform: translateY(-5px); }
 .card:hover img { transform: rotate(9deg) scale(1.08); }
 .card:hover .icon:not(.diagonal) { translate: 4px; }
@@ -326,7 +326,7 @@ dialog {
   padding: clamp(24px, 4vw, 40px);
 }
 dialog[open] { animation: rise .24s ease-out; }
-dialog::backdrop { background: #24153377; backdrop-filter: blur(5px); }
+dialog::backdrop { background: #0a163f77; backdrop-filter: blur(5px); }
 .close { position: absolute; right: 14px; top: 12px; font-size: 30px; width: 44px; }
 dialog h2 { margin: 20px 0; font-size: 40px; }
 #options { display: grid; gap: 10px; }
@@ -340,7 +340,7 @@ dialog h2 { margin: 20px 0; font-size: 40px; }
   cursor: pointer;
 }
 #options input { accent-color: var(--blue); margin: 0; }
-#options label:has(:checked) { background: #edf2ff; border-color: var(--blue); }
+#options label:has(:checked) { background: #f3eafb; border-color: var(--blue); }
 #options small { grid-column: 2 / -1; font-size: .9rem; }
 #next-step { margin: 20px 0; font-size: .93rem; }
 dialog .button { width: 100%; }
@@ -391,7 +391,7 @@ dialog .button { width: 100%; }
     background: var(--paper);
     border-radius: 16px;
     padding: 16px 22px;
-    box-shadow: 0 8px 22px #3e275621;
+    box-shadow: 0 8px 22px #121d4121;
     font-size: 1rem;
   }
   header:has([aria-expanded="true"]) nav { display: grid; gap: 0; }
