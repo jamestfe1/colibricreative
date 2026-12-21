@@ -16,7 +16,7 @@ Fixed-price sessions use [Stripe-hosted checkout](https://docs.stripe.com/paymen
 
 Stripe sets the amount and collects payment and email. Verify the amount, currency, and duration on each hosted checkout before publishing. Test with sandbox links first and use live links in production. Never put secret keys into the site. Confirm payment in Stripe before following up with the buyer by email to schedule; the site does not reserve time slots or verify payment.
 
-If a URL is blank or invalid, the corresponding button opens an email to Marina requesting a Stripe link and times. This does not charge the visitor. The complimentary introduction uses [Calendly](https://calendly.com/marinatfe5). Custom projects and monthly advisory options are priced **from** the listed amounts and open a scope inquiry instead of checkout.
+If a URL is blank or invalid, the corresponding button opens an email to Marina requesting a Stripe link and times. This does not charge the visitor. The complimentary introduction books on [Cal.com](https://cal.com/colibri-creative-agency). Custom projects and monthly advisory options are priced **from** the listed amounts and open a scope inquiry instead of checkout.
 
 ## Smoke checks
 
