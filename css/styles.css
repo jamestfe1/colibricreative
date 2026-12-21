@@ -20,9 +20,9 @@
 
 :root {
   --paper: #fffdf7;
-  --ink: #101f3c;
+  --ink: #3e2756;
   --blue: #204cc8;
-  --line: #15294c38;
+  --line: #3e275638;
   --display: Newsreader, Georgia, serif;
   --header: clamp(88px, 7.2vw, 116px);
   --height: clamp(690px, 55vw, 910px);
@@ -134,7 +134,7 @@ nav { gap: clamp(22px, 3.15vw, 64px); font-weight: 580; }
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 16px;
-  box-shadow: 0 12px 28px #101f3c15;
+  box-shadow: 0 12px 28px #3e275615;
 }
 .menu a { display: block; padding: 10px 0; }
 .call { padding: 12px 22px; background: var(--ink); gap: 15px; }
@@ -326,7 +326,7 @@ dialog {
   padding: clamp(24px, 4vw, 40px);
 }
 dialog[open] { animation: rise .24s ease-out; }
-dialog::backdrop { background: #0a163f77; backdrop-filter: blur(5px); }
+dialog::backdrop { background: #24153377; backdrop-filter: blur(5px); }
 .close { position: absolute; right: 14px; top: 12px; font-size: 30px; width: 44px; }
 dialog h2 { margin: 20px 0; font-size: 40px; }
 #options { display: grid; gap: 10px; }
@@ -391,7 +391,7 @@ dialog .button { width: 100%; }
     background: var(--paper);
     border-radius: 16px;
     padding: 16px 22px;
-    box-shadow: 0 8px 22px #121d4121;
+    box-shadow: 0 8px 22px #3e275621;
     font-size: 1rem;
   }
   header:has([aria-expanded="true"]) nav { display: grid; gap: 0; }
