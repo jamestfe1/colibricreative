@@ -282,8 +282,11 @@ h1 em svg {
   justify-content: space-between;
   flex-wrap: wrap;
 }
-.card-action::after { position: absolute; inset: 0; content: ""; border-radius: 24px; }
+.card > .card-action::after { position: absolute; inset: 0; content: ""; border-radius: 24px; }
 .card-action span { color: var(--blue); font-size: .92rem; gap: 5px; }
+.consultation-options { display: grid; margin-top: auto; }
+.consultation-options .card-action { min-height: 48px; padding-top: 0; }
+.card-action:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: .2em; }
 .card:hover { transform: translateY(-5px); }
 .card:hover img { transform: rotate(9deg) scale(1.08); }
 .card:hover .icon:not(.diagonal) { translate: 4px; }

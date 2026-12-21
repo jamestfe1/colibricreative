@@ -13,7 +13,6 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-latin-standard-normal.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-latin-standard-italic.woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
-  <script src="js/stripe-links.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body id="top">
@@ -110,19 +109,22 @@
         <img src="assets/sprout.svg" width="86" height="86" alt="">
         <h3>Intro call</h3>
         <p>Tell me what you’re working on, ask a few questions, and see if we’re a good fit.</p>
-        <a class="card-action" href="https://cal.com/colibri-creative-agency" target="_blank" rel="noopener">Free · 15 min <span>Book a call <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></span></a>
+        <a class="card-action" href="https://cal.com/colibri-creative-agency/15min" target="_blank" rel="noopener">Free · 15 min <span>Book a call <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></span></a>
       </article>
       <article class="card">
         <img src="assets/flower.svg" width="86" height="86" alt="">
         <h3>Consultation</h3>
         <p>Bring a brand, website, or marketing question. Leave with clear next steps.</p>
-        <button class="card-action" data-session="consultation" aria-label="Choose a consultation: 30 minutes for $45 or 60 minutes for $85">From $45 <span>30 or 60 min <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span></button>
+        <div class="consultation-options">
+          <a class="card-action" href="https://cal.com/colibri-creative-agency/30min" target="_blank" rel="noopener" aria-label="Book a 30-minute consultation for $45">$45 · 30 min <span>Book now <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></span></a>
+          <a class="card-action" href="https://cal.com/colibri-creative-agency/1-hour-meeting" target="_blank" rel="noopener" aria-label="Book a 60-minute consultation for $85">$85 · 60 min <span>Book now <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></span></a>
+        </div>
       </article>
       <article class="card">
         <img src="assets/flowers.svg" width="86" height="86" alt="">
         <h3>Working session</h3>
         <p>Work side by side on a content plan, customer journey, or workflow you can put to use.</p>
-        <button class="card-action" data-session="working" aria-label="Book a 90-minute working session for $125">$125 · 90 min <span>Get started <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span></button>
+        <a class="card-action" href="https://cal.com/colibri-creative-agency/90-min-working-session" target="_blank" rel="noopener" aria-label="Book a 90-minute working session for $125">$125 · 90 min <span>Book now <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></span></a>
       </article>
     </div>
     <div id="projects" class="grid" hidden></div>
@@ -173,7 +175,7 @@
     <div class="wrap">
       <h2>Let’s talk about <em>your business.</em></h2>
       <div class="actions">
-        <a class="button" href="https://cal.com/colibri-creative-agency" target="_blank" rel="noopener">Book a free intro call <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="button" href="https://cal.com/colibri-creative-agency/15min" target="_blank" rel="noopener">Book a free intro call <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
         <a class="text-link email" href="mailto:colibricreativeinfo@gmail.com">colibricreativeinfo@gmail.com</a>
       </div>
       <div class="fine-print">
@@ -188,8 +190,8 @@
     <div class="label" id="dialog-type"></div>
     <h2 id="dialog-title"></h2>
     <div id="options"></div>
-    <p id="next-step" aria-live="polite"></p>
-    <a class="button" id="continue"></a>
+    <p id="next-step">I’ll confirm the scope, timing, and price with you before any work or payment.</p>
+    <a class="button" id="continue">Email Marina to discuss ↗</a>
   </dialog>
 </body>
 </html>
