@@ -305,12 +305,20 @@ h1 em svg {
 .steps [open] summary::after { content: "−"; }
 .steps small { width: 53px; font: 700 .9rem "DM Sans", sans-serif; color: var(--blue); }
 .steps p { margin: -5px 0 24px 53px; }
-#about { align-items: center; }
-.portrait { width: 92%; }
+#about { align-items: stretch; }
+.portrait {
+  position: relative;
+  width: 92%;
+  align-self: stretch;
+  min-height: 0;
+}
 .portrait img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
+  object-position: center 14%;
   border-radius: 48% 48% 8px 8px;
 }
 .canvas { position: relative; width: 92%; }
@@ -439,6 +447,7 @@ dialog .button { width: 100%; }
   .split { gap: 36px; }
   .split h2, footer h2 { font-size: clamp(36px, 9.4vw, 55px); }
   .canvas, .portrait { max-width: 400px; margin: auto; }
+  .portrait { aspect-ratio: 4 / 5; width: 100%; }
   .contact-copy { text-align: center; }
   .contact-panel { padding-bottom: 36px; }
   .steps summary { font-size: 1.7rem; }
