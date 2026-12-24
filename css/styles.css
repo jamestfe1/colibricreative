@@ -322,7 +322,12 @@ h1 em svg {
   border-radius: 48% 48% 8px 8px;
 }
 .canvas { position: relative; width: 92%; }
-.canvas img:first-child { width: 100%; height: auto; border-radius: 48% 48% 8px 8px; }
+/* Contact painting: soft inverted arch (flat top, rounded base) — distinct from About portrait */
+.canvas img:first-child {
+  width: 100%;
+  height: auto;
+  border-radius: 14px 14px 48% 48%;
+}
 .visitor { position: absolute; top: 10%; right: -8%; width: 41%; animation: hover 5s infinite ease-in-out; }
 .signature { margin-top: 23px; }
 footer {
