@@ -306,16 +306,31 @@ h1 em svg {
 .steps small { width: 53px; font: 700 .9rem "DM Sans", sans-serif; color: var(--blue); }
 .steps p { margin: -5px 0 24px 53px; }
 #about { align-items: center; }
+.portrait { width: 92%; }
+.portrait img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 48% 48% 8px 8px;
+}
 .canvas { position: relative; width: 92%; }
 .canvas img:first-child { width: 100%; height: auto; border-radius: 48% 48% 8px 8px; }
 .visitor { position: absolute; top: 10%; right: -8%; width: 41%; animation: hover 5s infinite ease-in-out; }
 .signature { margin-top: 23px; }
 footer {
-  text-align: center;
   padding-top: clamp(65px, 7vw, 112px);
   background: linear-gradient(#fffdf7bd, #fffdf7f2), url("../assets/meadow.webp") center 48% / cover;
 }
-footer .actions { margin-block: 34px 82px; }
+.contact-panel { align-items: center; padding-bottom: clamp(40px, 5vw, 72px); }
+.contact-copy { text-align: left; }
+.contact-copy h2 { margin-top: 0; }
+footer .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  margin-block: 28px 0;
+}
 .fine-print { display: flex; gap: 26px; font-size: .9rem; border-top: 1px solid var(--line); padding: 25px 0; }
 .fine-print span { margin-right: auto; }
 
@@ -423,12 +438,14 @@ dialog .button { width: 100%; }
   .card p { max-width: none; }
   .split { gap: 36px; }
   .split h2, footer h2 { font-size: clamp(36px, 9.4vw, 55px); }
-  .canvas { max-width: 400px; margin: auto; }
+  .canvas, .portrait { max-width: 400px; margin: auto; }
+  .contact-copy { text-align: center; }
+  .contact-panel { padding-bottom: 36px; }
   .steps summary { font-size: 1.7rem; }
   .steps small { width: 38px; }
   .steps p { margin-left: 38px; }
   .fine-print { font-size: .78rem; gap: 15px; flex-wrap: wrap; justify-content: center; }
-  footer .actions { margin-bottom: 55px; gap: 20px; flex-direction: column; }
+  footer .actions { margin-bottom: 0; gap: 20px; flex-direction: column; }
   dialog h2 { font-size: 34px; }
 }
 @media (max-width: 380px) {
