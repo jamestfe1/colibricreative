@@ -2,7 +2,7 @@
 
 Static website for Marina Ferreira’s digital marketing practice. Open `index.html` or run `python3 -m http.server 8080` and visit http://localhost:8080. No build step is required.
 
-The home page uses web-optimized crops of Marina’s supplied painting and separate transparent layers for the hummingbird. The pause button stops the ongoing animations. Visitors who prefer reduced motion get a still composition.
+The home page uses web-optimized crops of Marina’s supplied painting and separate transparent layers for the hummingbird. The About section shows Marina’s portrait; the painted meadow with the hummingbird mark sits in the contact section. The pause button stops the ongoing animations. Visitors who prefer reduced motion get a still composition.
 
 ## Session bookings
 
